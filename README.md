@@ -1,8 +1,4 @@
 
-<p align="center">
-  <img width="570" alt="images" src="https://github.com/user-attachments/assets/2ee7ddc6-6e99-401b-ae06-23966e0f7e58" />
-</p>
-
 # 🌿 **Persona**  
 An interactive AI-powered mental wellness platform.  
 
